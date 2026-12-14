@@ -1,0 +1,664 @@
+{
+  "name": "BIL207 Proje 16 - Depoda iki rafa ürün dağıtımı",
+  "timePeriod": 500,
+  "clockEnabled": false,
+  "projectId": "bil207proje16",
+  "focussedCircuit": 16001,
+  "orderedTabs": [
+    16001
+  ],
+  "scopes": [
+    {
+      "id": 16001,
+      "name": "Depo",
+      "allNodes": [
+        {
+          "x": 10,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            19
+          ]
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            20
+          ]
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            21
+          ]
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            33
+          ]
+        },
+        {
+          "x": -10,
+          "y": -10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            20
+          ]
+        },
+        {
+          "x": -10,
+          "y": 10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            27
+          ]
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            29
+          ]
+        },
+        {
+          "x": -10,
+          "y": -10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            23
+          ]
+        },
+        {
+          "x": -10,
+          "y": 10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            30
+          ]
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            17
+          ]
+        },
+        {
+          "x": -10,
+          "y": -10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            24
+          ]
+        },
+        {
+          "x": -10,
+          "y": 0,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            25
+          ]
+        },
+        {
+          "x": -10,
+          "y": 10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            28
+          ]
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            31
+          ]
+        },
+        {
+          "x": -10,
+          "y": -10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            32
+          ]
+        },
+        {
+          "x": -10,
+          "y": 10,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            34
+          ]
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "type": 1,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            18
+          ]
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            9
+          ]
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "type": 0,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            16
+          ]
+        },
+        {
+          "x": 160,
+          "y": 100,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            0,
+            22,
+            24
+          ]
+        },
+        {
+          "x": 200,
+          "y": 180,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            1,
+            4,
+            25
+          ]
+        },
+        {
+          "x": 240,
+          "y": 260,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            2,
+            26,
+            28
+          ]
+        },
+        {
+          "x": 520,
+          "y": 100,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            19,
+            23
+          ]
+        },
+        {
+          "x": 520,
+          "y": 110,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            22,
+            7
+          ]
+        },
+        {
+          "x": 160,
+          "y": 340,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            19,
+            10
+          ]
+        },
+        {
+          "x": 200,
+          "y": 350,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            20,
+            11
+          ]
+        },
+        {
+          "x": 300,
+          "y": 260,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            21,
+            27
+          ]
+        },
+        {
+          "x": 300,
+          "y": 200,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            26,
+            5
+          ]
+        },
+        {
+          "x": 240,
+          "y": 360,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            21,
+            12
+          ]
+        },
+        {
+          "x": 490,
+          "y": 190,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            6,
+            30
+          ]
+        },
+        {
+          "x": 490,
+          "y": 130,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            29,
+            8
+          ]
+        },
+        {
+          "x": 500,
+          "y": 350,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            13,
+            32
+          ]
+        },
+        {
+          "x": 500,
+          "y": 380,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            31,
+            14
+          ]
+        },
+        {
+          "x": 510,
+          "y": 460,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            3,
+            34
+          ]
+        },
+        {
+          "x": 510,
+          "y": 400,
+          "type": 2,
+          "bitWidth": 1,
+          "label": "",
+          "connections": [
+            33,
+            15
+          ]
+        }
+      ],
+      "nodes": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "restrictedCircuitElementsUsed": [],
+      "layout": {
+        "width": 100,
+        "height": 100,
+        "title_x": 50,
+        "title_y": 13,
+        "titleEnabled": true
+      },
+      "Input": [
+        {
+          "x": 100,
+          "y": 100,
+          "objectType": "Input",
+          "label": "A",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              1,
+              {
+                "x": 0,
+                "y": 20,
+                "id": 101
+              }
+            ],
+            "nodes": {
+              "output1": 0
+            },
+            "values": {
+              "state": 0
+            }
+          }
+        },
+        {
+          "x": 100,
+          "y": 180,
+          "objectType": "Input",
+          "label": "B",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              1,
+              {
+                "x": 0,
+                "y": 40,
+                "id": 102
+              }
+            ],
+            "nodes": {
+              "output1": 1
+            },
+            "values": {
+              "state": 0
+            }
+          }
+        },
+        {
+          "x": 100,
+          "y": 260,
+          "objectType": "Input",
+          "label": "C",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              1,
+              {
+                "x": 0,
+                "y": 60,
+                "id": 103
+              }
+            ],
+            "nodes": {
+              "output1": 2
+            },
+            "values": {
+              "state": 0
+            }
+          }
+        },
+        {
+          "x": 100,
+          "y": 460,
+          "objectType": "Input",
+          "label": "D",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              1,
+              {
+                "x": 0,
+                "y": 80,
+                "id": 104
+              }
+            ],
+            "nodes": {
+              "output1": 3
+            },
+            "values": {
+              "state": 0
+            }
+          }
+        }
+      ],
+      "AndGate": [
+        {
+          "x": 350,
+          "y": 190,
+          "objectType": "AndGate",
+          "label": "G1",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              2,
+              1
+            ],
+            "nodes": {
+              "inp": [
+                4,
+                5
+              ],
+              "output1": 6
+            }
+          }
+        },
+        {
+          "x": 560,
+          "y": 390,
+          "objectType": "AndGate",
+          "label": "G4",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              2,
+              1
+            ],
+            "nodes": {
+              "inp": [
+                14,
+                15
+              ],
+              "output1": 16
+            }
+          }
+        }
+      ],
+      "OrGate": [
+        {
+          "x": 560,
+          "y": 120,
+          "objectType": "OrGate",
+          "label": "G2",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              2,
+              1
+            ],
+            "nodes": {
+              "inp": [
+                7,
+                8
+              ],
+              "output1": 9
+            }
+          }
+        },
+        {
+          "x": 350,
+          "y": 350,
+          "objectType": "OrGate",
+          "label": "G3",
+          "direction": "RIGHT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "RIGHT",
+              3,
+              1
+            ],
+            "nodes": {
+              "inp": [
+                10,
+                11,
+                12
+              ],
+              "output1": 13
+            }
+          }
+        }
+      ],
+      "Output": [
+        {
+          "x": 720,
+          "y": 120,
+          "objectType": "Output",
+          "label": "Y1",
+          "direction": "LEFT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "LEFT",
+              1,
+              {
+                "x": 100,
+                "y": 40,
+                "id": 201
+              }
+            ],
+            "nodes": {
+              "inp1": 17
+            }
+          }
+        },
+        {
+          "x": 720,
+          "y": 390,
+          "objectType": "Output",
+          "label": "Y2",
+          "direction": "LEFT",
+          "labelDirection": "UP",
+          "propagationDelay": 0,
+          "customData": {
+            "constructorParamaters": [
+              "LEFT",
+              1,
+              {
+                "x": 100,
+                "y": 60,
+                "id": 202
+              }
+            ],
+            "nodes": {
+              "inp1": 18
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
